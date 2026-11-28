@@ -575,6 +575,12 @@ h1 {
   margin: 0;
 }
 
+.profile-social-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .university-link {
   display: block;
   color: var(--card-ink);
@@ -589,25 +595,39 @@ h1 {
   text-decoration-thickness: 2px;
 }
 
-.linkedin-button {
+.linkedin-button,
+.cv-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
   height: 36px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--card-ink);
   text-decoration: none;
   transition: transform 0.18s ease;
 }
 
-.linkedin-button:hover {
+.linkedin-button {
+  width: 36px;
+}
+
+.cv-button {
+  padding: 7px 12px;
+  border: 1px solid var(--card-ink);
+  border-radius: 3px;
+  background: var(--card-ink);
+  color: var(--card);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.linkedin-button:hover,
+.cv-button:hover {
   transform: translateY(-1px);
 }
 
-.linkedin-button:focus-visible {
+.linkedin-button:focus-visible,
+.cv-button:focus-visible {
   outline: 2px solid var(--card-ink);
   outline-offset: 3px;
 }

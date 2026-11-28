@@ -14,6 +14,6 @@ Open `index.html` in a browser.
 - `research.html` contains research and publication information.
 - `teaching.html` contains teaching information.
 - `learning-blog.html` contains interactive learning notes and visualizations.
+- `cv-michael-pen.pdf` is the downloadable CV linked from the homepage.
 
-Update the page content with your details. Add direct links to your email
-address, CV, or academic profiles when you are ready to share them.
+Update page content and profile links as needed.
